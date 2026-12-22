@@ -77,11 +77,22 @@ const Translations = {
     project_role_label: "Rol:",
     project_type_school: "Proyecto académico",
     project_type_internship: "Proyecto de prácticas",
+    project_type_personal: "Proyecto personal",
+    project_type_team: "Proyecto en equipo",
+    project_private: "Repositorio privado",
     role_scrum: "Scrum Master",
     role_dev: "Programador",
     role_dev_backend: "Programador y backend",
     role_backend: "Programador backend",
     shot_alt: "Captura {n} de {project}",
+    project_puntual_alt:
+      "Tres pantallas de Puntual en el teléfono: inicio, entrada marcada dentro de la geocerca y horas extras aprobadas",
+    project_puntual_desc:
+      "Control de asistencia para personal de campo: marca la entrada y la salida con una geocerca que valida el servidor, y permite pedir y aprobar horas extras con avisos en tiempo real y reportes en CSV. Tiene pruebas automatizadas contra un PostgreSQL real. Desarrollada con asistencia de IA (Claude Code).",
+    project_eureka_alt:
+      "Reto de EUREKA: una operación, la respuesta escrita y las reglas activas que debe cumplir",
+    project_eureka_desc:
+      "Juego educativo de matemáticas inspirado en The Password Game: el jugador escribe expresiones completas y cada reto suma una regla nueva. Tiene cinco mundos, puntos con racha, dificultad adaptativa, clasificaciones y un panel para docentes. Desarrollado con asistencia de IA (Claude Code).",
     shot_open: "Ampliar captura {n} de {project}",
     carousel_goto: "Ir a la foto {n}",
     carousel_prev: "Foto anterior",
@@ -195,11 +206,22 @@ const Translations = {
     project_role_label: "Role:",
     project_type_school: "Academic project",
     project_type_internship: "Internship project",
+    project_type_personal: "Personal project",
+    project_type_team: "Team project",
+    project_private: "Private repository",
     role_scrum: "Scrum Master",
     role_dev: "Developer",
     role_dev_backend: "Developer & backend",
     role_backend: "Backend developer",
     shot_alt: "Screenshot {n} of {project}",
+    project_puntual_alt:
+      "Three Puntual phone screens: home, a clock-in inside the geofence and approved overtime",
+    project_puntual_desc:
+      "Attendance tracking for field staff: clock-in and clock-out with a server-validated geofence, plus overtime requests and approvals with real-time notifications and CSV reports. Automated tests run against a real PostgreSQL database. Built with AI assistance (Claude Code).",
+    project_eureka_alt:
+      "EUREKA challenge: an operation, the typed answer and the active rules it must follow",
+    project_eureka_desc:
+      "Educational math game inspired by The Password Game: players write complete expressions and each challenge adds a new rule. It has five worlds, streak-based scoring, adaptive difficulty, leaderboards and a teacher panel. Built with AI assistance (Claude Code).",
     shot_open: "Enlarge screenshot {n} of {project}",
     carousel_goto: "Go to photo {n}",
     carousel_prev: "Previous photo",

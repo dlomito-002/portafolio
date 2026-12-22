@@ -12,14 +12,13 @@ const I18n = (() => {
       getDict()[key] || ""
     );
 
-  const getAge = (birthdate) => {
-    const birth = new Date(birthdate);
+  // Solo se publica el año y el mes ("AAAA-MM"), no la fecha completa:
+  // la edad sube cuando termina el mes de nacimiento, así nunca muestra de más.
+  const getAge = (birthMonth) => {
+    const [year, month] = birthMonth.split("-").map(Number);
     const today = new Date();
-    let age = today.getFullYear() - birth.getFullYear();
-    const hadBirthday =
-      today.getMonth() > birth.getMonth() ||
-      (today.getMonth() === birth.getMonth() && today.getDate() >= birth.getDate());
-    return hadBirthday ? age : age - 1;
+    const age = today.getFullYear() - year;
+    return today.getMonth() + 1 > month ? age : age - 1;
   };
 
   const applyMeta = (dict) => {
@@ -39,8 +38,8 @@ const I18n = (() => {
     document.querySelectorAll("[data-i18n]").forEach((el) => {
       const key = el.getAttribute("data-i18n");
       if (dict[key] === undefined) return;
-      el.textContent = el.dataset.birthdate
-        ? dict[key].replace("{age}", getAge(el.dataset.birthdate))
+      el.textContent = el.dataset.birthMonth
+        ? dict[key].replace("{age}", getAge(el.dataset.birthMonth))
         : dict[key];
     });
   };
