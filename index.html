@@ -12,14 +12,19 @@
   <meta property="og:description" content="Portafolio de Diego Alejandro Velásquez Cuté, Perito en Informática y desarrollador web con enfoque en backend." />
   <meta property="og:type" content="website" />
   <meta property="og:locale" content="es_GT" />
-  <meta name="twitter:card" content="summary" />
+  <meta property="og:url" content="https://diegov-dev.onrender.com/" />
+  <meta property="og:image" content="https://diegov-dev.onrender.com/assets/img/og-image.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="canonical" href="https://diegov-dev.onrender.com/" />
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
     "@type": "Person",
     "name": "Diego Alejandro Velásquez Cuté",
     "jobTitle": "Desarrollador Web",
-    "birthDate": "2008-02-24",
+    "url": "https://diegov-dev.onrender.com/",
     "nationality": "Guatemalteca",
     "alumniOf": "Colegio Técnico Laboral Kinal",
     "sameAs": [
@@ -129,7 +134,7 @@
               </li>
               <li class="about__data-item">
                 <span class="about__data-label" data-i18n="about_data_age_label">Edad</span>
-                <span class="about__data-value" data-birthdate="2008-02-24" data-i18n="about_data_age_value">18 años</span>
+                <span class="about__data-value" data-birth-month="2008-02" data-i18n="about_data_age_value">18 años</span>
               </li>
               <li class="about__data-item">
                 <span class="about__data-label" data-i18n="about_data_school_label">Centro educativo</span>
@@ -333,6 +338,102 @@
         <h2 class="section-title reveal" data-i18n="projects_title">Proyectos</h2>
 
         <div class="projects__grid">
+          <article class="project-card reveal">
+            <div class="project-card__image project-carousel" data-carousel>
+              <div class="project-carousel__track">
+                <button class="project-carousel__slide" type="button" data-index="0" data-project="Puntual" data-shot="1">
+                  <img src="assets/img/projects/puntual/puntual-01.jpg" alt="" data-i18n-attr="alt:project_puntual_alt" width="900" height="563" loading="lazy" />
+                </button>
+                <button class="project-carousel__slide" type="button" data-index="1" data-project="Puntual" data-shot="2">
+                  <img src="assets/img/projects/puntual/puntual-02.jpg" alt="Captura 2 de Puntual" width="900" height="563" loading="lazy" />
+                </button>
+              </div>
+              <button class="project-carousel__arrow project-carousel__arrow--prev" type="button" data-i18n-attr="aria-label:carousel_prev" aria-label="Foto anterior">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m15 18-6-6 6-6"></path></svg>
+              </button>
+              <button class="project-carousel__arrow project-carousel__arrow--next" type="button" data-i18n-attr="aria-label:carousel_next" aria-label="Foto siguiente">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m9 18 6-6-6-6"></path></svg>
+              </button>
+              <div class="project-carousel__dots">
+                <button class="project-carousel__dot is-active" type="button" data-index="0"></button>
+                <button class="project-carousel__dot" type="button" data-index="1"></button>
+              </div>
+            </div>
+            <div class="project-card__body">
+              <div class="project-card__meta">
+                <span class="project-card__type" data-i18n="project_type_personal">Proyecto personal</span>
+                <span class="project-card__role"><span data-i18n="project_role_label">Rol:</span> <span data-i18n="role_dev">Programador</span></span>
+              </div>
+              <h3 class="project-card__title">Puntual</h3>
+              <p class="project-card__desc" data-i18n="project_puntual_desc">Control de asistencia para personal de campo: marca la entrada y la salida con una geocerca que valida el servidor, y permite pedir y aprobar horas extras con avisos en tiempo real y reportes en CSV. Tiene pruebas automatizadas contra un PostgreSQL real. Desarrollada con asistencia de IA (Claude Code).</p>
+              <div class="project-card__tags">
+                <span class="tag">TypeScript</span>
+                <span class="tag">NestJS</span>
+                <span class="tag">PostgreSQL</span>
+                <span class="tag">PostGIS</span>
+                <span class="tag">React</span>
+                <span class="tag">Vite</span>
+                <span class="tag">Vitest</span>
+                <span class="tag">Playwright</span>
+                <span class="tag">Claude Code</span>
+              </div>
+              <div class="project-card__footer">
+                <a class="project-card__link" href="https://github.com/dlomito-002/Puntual" target="_blank" rel="noopener noreferrer">
+                  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2C6.48 2 2 6.58 2 12.25c0 4.53 2.87 8.37 6.84 9.73.5.1.68-.22.68-.49 0-.24-.01-.87-.01-1.71-2.78.62-3.37-1.36-3.37-1.36-.45-1.18-1.11-1.49-1.11-1.49-.91-.64.07-.63.07-.63 1 .07 1.53 1.05 1.53 1.05.89 1.56 2.34 1.11 2.91.85.09-.66.35-1.11.63-1.37-2.22-.26-4.56-1.14-4.56-5.07 0-1.12.39-2.03 1.03-2.75-.1-.26-.45-1.31.1-2.72 0 0 .84-.28 2.75 1.05a9.29 9.29 0 0 1 5 0c1.91-1.33 2.75-1.05 2.75-1.05.55 1.41.2 2.46.1 2.72.64.72 1.03 1.63 1.03 2.75 0 3.94-2.34 4.8-4.57 5.06.36.32.68.94.68 1.9 0 1.37-.01 2.47-.01 2.81 0 .27.18.6.69.49A10.26 10.26 0 0 0 22 12.25C22 6.58 17.52 2 12 2Z"></path></svg>
+                  <span data-i18n="project_link">Ver repositorio</span>
+                </a>
+              </div>
+            </div>
+          </article>
+          <article class="project-card reveal">
+            <div class="project-card__image project-carousel" data-carousel>
+              <div class="project-carousel__track">
+                <button class="project-carousel__slide" type="button" data-index="0" data-project="EUREKA" data-shot="1">
+                  <img src="assets/img/projects/eureka/eureka-01.jpg" alt="" data-i18n-attr="alt:project_eureka_alt" width="900" height="563" loading="lazy" />
+                </button>
+                <button class="project-carousel__slide" type="button" data-index="1" data-project="EUREKA" data-shot="2">
+                  <img src="assets/img/projects/eureka/eureka-02.jpg" alt="Captura 2 de EUREKA" width="900" height="563" loading="lazy" />
+                </button>
+                <button class="project-carousel__slide" type="button" data-index="2" data-project="EUREKA" data-shot="3">
+                  <img src="assets/img/projects/eureka/eureka-03.jpg" alt="Captura 3 de EUREKA" width="900" height="563" loading="lazy" />
+                </button>
+              </div>
+              <button class="project-carousel__arrow project-carousel__arrow--prev" type="button" data-i18n-attr="aria-label:carousel_prev" aria-label="Foto anterior">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m15 18-6-6 6-6"></path></svg>
+              </button>
+              <button class="project-carousel__arrow project-carousel__arrow--next" type="button" data-i18n-attr="aria-label:carousel_next" aria-label="Foto siguiente">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m9 18 6-6-6-6"></path></svg>
+              </button>
+              <div class="project-carousel__dots">
+                <button class="project-carousel__dot is-active" type="button" data-index="0"></button>
+                <button class="project-carousel__dot" type="button" data-index="1"></button>
+                <button class="project-carousel__dot" type="button" data-index="2"></button>
+              </div>
+            </div>
+            <div class="project-card__body">
+              <div class="project-card__meta">
+                <span class="project-card__type" data-i18n="project_type_team">Proyecto en equipo</span>
+                <span class="project-card__role"><span data-i18n="project_role_label">Rol:</span> <span data-i18n="role_dev">Programador</span></span>
+              </div>
+              <h3 class="project-card__title">EUREKA</h3>
+              <p class="project-card__desc" data-i18n="project_eureka_desc">Juego educativo de matemáticas inspirado en The Password Game: el jugador escribe expresiones completas y cada reto suma una regla nueva. Tiene cinco mundos, puntos con racha, dificultad adaptativa, clasificaciones y un panel para docentes. Desarrollado con asistencia de IA (Claude Code).</p>
+              <div class="project-card__tags">
+                <span class="tag">TypeScript</span>
+                <span class="tag">NestJS</span>
+                <span class="tag">Prisma</span>
+                <span class="tag">PostgreSQL</span>
+                <span class="tag">React</span>
+                <span class="tag">Vite</span>
+                <span class="tag">Claude Code</span>
+              </div>
+              <div class="project-card__footer">
+                <a class="project-card__link" href="https://github.com/jeremy-maza/EUREKA" target="_blank" rel="noopener noreferrer">
+                  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2C6.48 2 2 6.58 2 12.25c0 4.53 2.87 8.37 6.84 9.73.5.1.68-.22.68-.49 0-.24-.01-.87-.01-1.71-2.78.62-3.37-1.36-3.37-1.36-.45-1.18-1.11-1.49-1.11-1.49-.91-.64.07-.63.07-.63 1 .07 1.53 1.05 1.53 1.05.89 1.56 2.34 1.11 2.91.85.09-.66.35-1.11.63-1.37-2.22-.26-4.56-1.14-4.56-5.07 0-1.12.39-2.03 1.03-2.75-.1-.26-.45-1.31.1-2.72 0 0 .84-.28 2.75 1.05a9.29 9.29 0 0 1 5 0c1.91-1.33 2.75-1.05 2.75-1.05.55 1.41.2 2.46.1 2.72.64.72 1.03 1.63 1.03 2.75 0 3.94-2.34 4.8-4.57 5.06.36.32.68.94.68 1.9 0 1.37-.01 2.47-.01 2.81 0 .27.18.6.69.49A10.26 10.26 0 0 0 22 12.25C22 6.58 17.52 2 12 2Z"></path></svg>
+                  <span data-i18n="project_link">Ver repositorio</span>
+                </a>
+              </div>
+            </div>
+          </article>
           <article class="project-card reveal">
             <div class="project-card__image project-carousel" data-carousel>
               <div class="project-carousel__track">
@@ -669,10 +770,7 @@
                 <span class="tag">Claude Code</span>
               </div>
               <div class="project-card__footer">
-                <a class="project-card__link" href="https://github.com/FernandoZL/carrousel-cumple" target="_blank" rel="noopener noreferrer">
-                  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2C6.48 2 2 6.58 2 12.25c0 4.53 2.87 8.37 6.84 9.73.5.1.68-.22.68-.49 0-.24-.01-.87-.01-1.71-2.78.62-3.37-1.36-3.37-1.36-.45-1.18-1.11-1.49-1.11-1.49-.91-.64.07-.63.07-.63 1 .07 1.53 1.05 1.53 1.05.89 1.56 2.34 1.11 2.91.85.09-.66.35-1.11.63-1.37-2.22-.26-4.56-1.14-4.56-5.07 0-1.12.39-2.03 1.03-2.75-.1-.26-.45-1.31.1-2.72 0 0 .84-.28 2.75 1.05a9.29 9.29 0 0 1 5 0c1.91-1.33 2.75-1.05 2.75-1.05.55 1.41.2 2.46.1 2.72.64.72 1.03 1.63 1.03 2.75 0 3.94-2.34 4.8-4.57 5.06.36.32.68.94.68 1.9 0 1.37-.01 2.47-.01 2.81 0 .27.18.6.69.49A10.26 10.26 0 0 0 22 12.25C22 6.58 17.52 2 12 2Z"></path></svg>
-                  <span data-i18n="project_link">Ver repositorio</span>
-                </a>
+                <span class="project-card__note" data-i18n="project_private">Repositorio privado</span>
               </div>
             </div>
           </article>

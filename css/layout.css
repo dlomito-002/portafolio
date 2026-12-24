@@ -652,6 +652,12 @@
   height: 16px;
 }
 
+.project-card__note {
+  font-size: 0.75rem;
+  color: var(--text-secondary);
+  font-style: italic;
+}
+
 /* Contact */
 .contact__inner {
   display: flex;

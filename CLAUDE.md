@@ -22,17 +22,17 @@ El contenido visible está en español **dentro del HTML** y se sobrescribe con 
 
 - `data-i18n="clave"` reemplaza el `textContent`; `data-i18n-attr="atributo:clave,..."` reemplaza atributos (`aria-label`, `alt`).
 - Texto nuevo requiere **la misma clave en `Translations.es` y `Translations.en`**; si falta una, queda el texto en español del HTML.
-- Plantillas con `{n}`, `{project}`, `{age}`: las rellena `i18n.js`. La edad se calcula desde `data-birthdate`; las etiquetas de los puntos del carrusel y los `alt`/`aria-label` de capturas se generan desde `data-index`, `data-shot` y `data-project`.
+- Plantillas con `{n}`, `{project}`, `{age}`: las rellena `i18n.js`. La edad se calcula desde `data-birth-month` (solo año y mes, `AAAA-MM`: no se publica la fecha de nacimiento completa); las etiquetas de los puntos del carrusel y los `alt`/`aria-label` de capturas se generan desde `data-index`, `data-shot` y `data-project`.
 - `I18n.t(clave, params)` expone traducciones a otros módulos; el cambio de idioma emite el evento `langchange`.
 - Las etiquetas de tecnología (`.tag`), nombres de proyecto y de habilidades técnicas no se traducen.
 
 ## Convenciones del contenido
 
 - Las habilidades técnicas se muestran por nivel (`data-level="1|2|3"` → Básico/Intermedio/Avanzado), no por porcentaje.
-- Cada tarjeta de proyecto lleva tipo, rol, descripción, etiquetas de tecnología verificadas contra su repositorio y enlace a GitHub. Las capturas van en `assets/img/projects/<proyecto>/<proyecto>-NN.jpg` (~900px de ancho), con `width`/`height` y `loading="lazy"`.
+- Cada tarjeta de proyecto lleva tipo, rol, descripción, etiquetas de tecnología verificadas contra su repositorio y enlace a GitHub. Si el repositorio es privado, en lugar del enlace va `<span class="project-card__note" data-i18n="project_private">`. Las capturas van en `assets/img/projects/<proyecto>/<proyecto>-NN.jpg` (~900px de ancho), con `width`/`height` y `loading="lazy"`.
 - Los `.reveal` se animan una sola vez con `IntersectionObserver` (`scrollReveal.js`).
 - El CV descargable está en `assets/docs/CV-Diego-Velasquez.pdf` y no debe incluir dirección de domicilio.
-- Faltan `og:image` y `canonical` hasta tener la URL pública del sitio.
+- La URL pública es `https://diegov-dev.onrender.com/`. `og:url`, `og:image` (`assets/img/og-image.jpg`, 1200×630), `canonical` y el `url` del JSON-LD apuntan ahí: si cambia el dominio, actualízalos todos.
 
 ## Git
 
